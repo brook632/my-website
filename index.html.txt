@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Harsha's Website</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background: #0f172a;
+      color: light blue;
+    }
+    h1 {
+      margin-top: 50px;
+      color: #38bdf8;
+    }
+    .box {
+      background: #1e293b;
+      padding: 20px;
+      margin: 30px auto;
+      width: 300px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Hi, I'm Harsha 👋</h1>
+
+  <div class="box">
+    <h2>About Me</h2>
+    <p>I'm a student learning coding and preparing for my future 🚀</p>
+  </div>
+
+  <div class="box">
+    <h2>My Goals</h2>
+    <p>Crack JEE, learn programming, build cool projects 💻</p>
+  </div>
+
+  <div class="box">
+    <h2>Contact</h2>
+    <p>Email: devaharsha@gmail.com</p>
+  </div>
+
+</body>
+</html>
